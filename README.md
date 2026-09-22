@@ -30,3 +30,8 @@ autoregressive models in resource-constrained image synthesis tasks.
 This project is released for academic and non-commercial use.
 Some parts of the code were adapted from Keras examples and from books for illustrative purposes; please refer to the individual references for proper attribution.
 
+Authors:
+
+Juan Diego Cortés — @juandic24
+María José — @MariaMinottaZ
+
