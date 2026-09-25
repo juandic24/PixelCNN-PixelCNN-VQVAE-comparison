@@ -33,5 +33,5 @@ Some parts of the code were adapted from Keras examples and from books for illus
 Authors:
 
 Juan Diego Cortés — @juandic24
-María José — @MariaMinottaZ
+Maria José Minotta — @MariaMinottaZ
 
